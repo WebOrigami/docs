@@ -308,16 +308,27 @@ Although Origami can always recognize [URLs](#urls) that start with a protocol, 
 
 ### Trailing slashes
 
-Paths in Origami follow a [trailing slash convention](/async-tree/interface.html#trailing-slash-convention). When writing a path for a folder, you have the _option_ to end the path with a trailing slash. If your project includes a folder called "markdown", both of these paths will find the folder:
+When writing a path for a folder, you have the _option_ to end the path with a trailing slash. If your project includes a folder called `content/posts`, both of these paths will find the folder:
 
 ```
-markdown
-markdown/
+content/posts
+content/posts/
 ```
 
-You may find the latter form a helpful as a reminder that "markdown/" references a folder.
+The slash can serve as reminder that the expression references a folder instead of a file. This aligns with Origami's [trailing slash convention](/async-tree/trailingSlash.html) in which, for example, a listing of the keys in `content` would include a trailing slash in `posts/` to let you know that was a subfolder.
 
-A trailing slash on a path to a file containing data [unpacks](fileTypes.html#unpacking-files) the file content into data; see below.
+If a path references a folder that doesn't exist, and you attempt to write to that path via a command like [`Dev.copy`](/builtins/dev/copy.html), then the folder will be created. In this command:
+
+```
+ori copy src/site.ori, clear build/
+```
+
+the trailing slash in `build/` lets Origami know you want it to create that path if the folder doesn't already exist. The plain `build` without the slash suffices only if the folder already exists.
+
+If a path references a file, a trailing slash instructs Origami to [unpack](fileTypes.html#unpacking-files) the file content into data. If `data/links.json` contains JSON data, then
+
+- `data/links.json` returns the raw contents of the file
+- `data/links.json/` returns the data unpacked from the file
 
 ### Result of a path
 

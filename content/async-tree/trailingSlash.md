@@ -45,7 +45,7 @@ As an example, the builtin `Tree.paths` operation returns a list of path-separat
 
 ## Indicating intent
 
-Tools can look at a trailing slash on a key to infer intent. For example, the Origami [language](/language) interprets the presence of a trailing slash to indicate that you're expecting to get back a traversable tree. If the value you're working with is a file, Origami implicitly [unpacks the file](/language/fileTypes.html#unpacking-files) into data. For example, the expression `data.json` returns the raw file contents of the indicated file, but `data.json/` (with a trailing slash) parses the JSON in the file and returns the data object.
+Tools can look at a trailing slash on a key to infer intent. For example, the Origami language interprets a [trailing slash in a path expression](/language/expressions.html#trailing-slashes) to indicate that you're expecting to get back a traversable tree. If the value you're working with is a file, Origami implicitly [unpacks the file](/language/fileTypes.html#unpacking-files) into data. For example, the expression `data.json` returns the raw file contents of the indicated file, but `data.json/` (with a trailing slash) parses the JSON in the file and returns the data object.
 
 ## Supporting the trailing slash convention
 
