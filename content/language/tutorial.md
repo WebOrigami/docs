@@ -32,7 +32,7 @@ Origami is based on a conceptual model called [Content/Transformation](/model.ht
     "@weborigami/origami": "${ Dev.version }"
   },
   "scripts": {
-    "build": "ori copy src/site.ori, clear files:build",
+    "build": "ori copy src/site.ori, clear build/",
     "start": "ori debug src/site.ori"
   }
 }
@@ -1049,7 +1049,7 @@ You have been previewing your blog with a local Origami server. You could deploy
 $ npm run build
 ```
 
-This runs an npm script that calls an Origami builtin, [`Dev.copy`](/builtins/dev/copy.html), to copy all the virtual files defined in `site.ori` into a real folder called `build`.
+This runs an npm script that calls an Origami builtin, [`Dev.copy`](/builtins/dev/copy.html), to copy all the virtual files defined in `site.ori` into a real folder called `build`. If that folder doesn't exist, it will be created.
 
 <span class="tutorialStep"></span> Inspect the contents of the `build` folder.
 

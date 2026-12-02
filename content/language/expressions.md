@@ -327,10 +327,10 @@ the trailing slash in `build/` lets Origami know you want it to create that path
 
 If a path references a file, a trailing slash instructs Origami to [unpack](fileTypes.html#unpacking-files) the file content into data. If `data/links.json` contains JSON data, then
 
-- `data/links.json` returns the raw contents of the file
-- `data/links.json/` returns the data unpacked from the file
+- `data/links.json` returns the raw file buffer; see more below
+- `data/links.json/` returns the data unpacked from the JSON text in the file
 
-### Result of a path
+### Result of a file path
 
 A path to a file returns the raw contents of the indicated file.
 
@@ -395,7 +395,7 @@ You can use Windows paths as shorthand object properties, but only for relative 
 
 ```
 {
-  \\\\Design\\Public\\assets
+  \\\\Design\\Public\\assets\\
 }
 ```
 
@@ -403,15 +403,15 @@ is shorthand for
 
 ```
 {
-  assets: \\\\Design\\Public\\assets
+  assets: \\\\Design\\Public\\assets\\
 }
 ```
 
-Absolute paths beginning with a drive letter (`C:\\src\\assets`) are not supported as shorthand properties, because `C:` looks like an object property. You can, however, use an angle bracket path as a shorthand property:
+Absolute paths beginning with a drive letter (`C:\\src\\assets\\`) are not supported as shorthand properties, because `C:` looks like an object property. You can, however, use an angle bracket path as a shorthand property:
 
 ```
 {
-  <C:\\src\\assets>
+  <C:\\src\\assets\\>
 }
 ```
 
