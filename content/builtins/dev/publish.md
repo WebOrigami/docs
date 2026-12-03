@@ -35,7 +35,7 @@ As an optimization, you may be able to use the same manifest technique above to 
 
 ```
   "scripts": {
-    "build": "ori publish src/site.ori, files:build, { manifest: 'built-files.json' }"
+    "build": "ori publish src/site.ori, build/, { manifest: 'built-files.json' }"
   }
 ```
 

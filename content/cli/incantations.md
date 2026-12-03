@@ -27,6 +27,6 @@ ori copy src/site.ori, clear build/
 
 This copies the virtual tree of files in `site.ori` into the local `build` folder, creating `build` and cleaning out any existing contents as necessary.
 
-- As above, this expression omits parentheses. Adding them looks like: `ori copy(src/site.ori, clear(files:build))`.
+- As above, this expression omits parentheses. Adding them looks like: `ori copy(src/site.ori, clear(build/))`.
 - The [`clear`](/builtins/tree/clear.html) call deletes any existing files in `build`. If `build` doesn't exist yet, it will be created.
 - The [`copy`](/builtins/dev/copy.html) call copies the virtual tree in `src/site.ori` to the `build` folder, thereby creating the static files necessary to deploy the site.

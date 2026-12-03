@@ -1,6 +1,6 @@
 Dev.publish(
   netlify.js(Origami.jsonKeys(src/site.ori))
-  files:build
+  build/
   {
     manifest: "built-files.json"
   }

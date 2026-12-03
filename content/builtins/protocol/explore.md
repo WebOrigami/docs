@@ -17,7 +17,7 @@ ${ Origami.yaml(Tree.keys(explore://weborigami.org/samples/greetings/)) }
 You can also copy such a site area locally:
 
 ```console
-$ ori copy explore://weborigami.org/samples/greetings/, files:snapshot
+$ ori copy explore://weborigami.org/samples/greetings/, snapshot/
 $ ls snapshot
 Alice   Bob   Carol
 $ cat snapshot/Alice

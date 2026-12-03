@@ -23,7 +23,7 @@ panels:
       Copy the result to **local files**, or include it in a larger build process.
     scene: session.ori.html
     content: |
-      $ ori copy download.ori, files:snapshot
+      $ ori copy download.ori, snapshot/
       $ ls -R snapshot
       feed.xml        images          index.html      posts
 

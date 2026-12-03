@@ -22,7 +22,7 @@ You'll need to have a currently-maintained version of [Node.js](https://nodejs.o
     "@weborigami/origami": "${ Dev.version }"
   },
   "scripts": {
-    "build": "ori copy src/site.ori, clear files:build",
+    "build": "ori copy src/site.ori, clear build/",
     "start": "ori serve watch src, =debug src/site.ori"
   }
 }

@@ -33,7 +33,7 @@ ${ samples/help/jsonKeys/site2.ori/about/.keys.json }
 Alternatively, you could change the site's [build script](/cli/incantations.html#building-a-site-as-static-files) in `package.json` to invoke `Origami.jsonKeys`:
 
 ```
-"build": "ori 'copy Origami.jsonKeys(src/site.ori), clear files:build'"
+"build": "ori 'copy Origami.jsonKeys(src/site.ori), clear build/'"
 ```
 
 By including the `.keys.json` files in the static build of the site, you will make it possible for yourself and others to completely traverse the site tree using the [SiteMap](/async-tree/SiteMap.html) class and the [`explore:`](/builtins/protocol/explore.html) protocol.

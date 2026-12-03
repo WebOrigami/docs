@@ -16,13 +16,13 @@ In this case, the `tree` parameter is typically a [SiteMap](/async-tree/SiteMap.
 For example, you can copy the original [Space Jam](https://www.spacejam.com/1996/) site to a local folder called `spacejam` via:
 
 ```console
-$ ori "copy crawl(httpstree://www.spacejam.com/1996/), files:spacejam"
+$ ori "copy crawl(httpstree://www.spacejam.com/1996/), spacejam/"
 ```
 
 On a machine that doesn't have Origami installed, you can invoke `ori` via npm's `npx` command:
 
 ```console
-$ npx @weborigami/origami "copy crawl(httpstree://www.spacejam.com/1996/), files:spacejam"
+$ npx @weborigami/origami "copy crawl(httpstree://www.spacejam.com/1996/), spacejam/"
 ```
 
 Crawling is a network-intensive operation, so a command to crawl a site like the (surprisingly large!) site above can take a long time to complete -- on the order of minutes.

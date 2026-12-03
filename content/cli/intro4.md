@@ -140,14 +140,14 @@ $ ori greetings.yaml
 Alice: Hello, Alice.
 Bob: Hello, Bob.
 Carol: Hello, Carol.
-$ ori copy greetings.yaml, files:greetings
+$ ori copy greetings.yaml, greetings/
 $ ls greetings
 Alice   Bob     Carol
 $ cat greetings/Alice
 Hello, Alice.
 ```
 
-The `files:greetings` argument indicates that [`copy`](/builtins/dev/copy.html) should copy the input YAML tree to a file system tree under a folder named `greetings`. As a result, the key/value pairs in the YAML file are now individual files in a `greetings` folder.
+The `greetings/` argument indicates that [`copy`](/builtins/dev/copy.html) should copy the input YAML tree to a file system tree under a folder named `greetings`. As a result, the key/value pairs in the YAML file are now individual files in a `greetings` folder.
 
 <span class="tutorialStep"></span> The important point here is that _all trees look the same to ori_. It doesn't matter whether a tree is defined in a single file like YAML, or a collection of loose files in the file system. Having unpacked the `greetings.yaml` file above, we can ask ori to display the `greetings` folder we just created:
 

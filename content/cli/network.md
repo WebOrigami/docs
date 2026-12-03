@@ -66,13 +66,13 @@ This lets you publish a site (or a folder of files, etc.) directly to the host.
 You can copy files from the network to your local machine with [`Dev.copy`](/builtins/dev/copy.html):
 
 ```console
-$ ori copy host.ori, files:snapshot
+$ ori copy host.ori, snapshot/
 ```
 
 This will leave alone any pre-existing files in the `snapshot` folder. If you want instead to have `snapshot` completely match the network files, you can use `Dev.publish` as above — but in the other direction:
 
 ```console
-$ ori publish host.ori, files:snapshot
+$ ori publish host.ori, snapshot/
 ```
 
 ## Caching network files locally
@@ -81,7 +81,7 @@ If you will often download files from a network host, it can be helpful to cache
 
 ```ori
 // hostCache.ori
-Tree.cache(host.ori, files:cache)
+Tree.cache(host.ori, cache/)
 ```
 
 You can then extract resources from this file:

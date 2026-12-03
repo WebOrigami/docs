@@ -103,7 +103,7 @@ HELLO, ALICE.
 <span class="tutorialStep"></span> You can transform a tree and save the results as files.
 
 ```console
-$ ori "copy Tree.map(greetings.yaml, template.js), files:html"
+$ ori "copy Tree.map(greetings.yaml, template.js), html/"
 $ ls html
 Alice   Bob     Carol
 ```

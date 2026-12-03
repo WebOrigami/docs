@@ -70,7 +70,7 @@ ${ Origami.yaml(explore://weborigami.org/samples/greetings/) }
 Or use ori to copy the contents of a site locally:
 
 ```console
-$ ori copy explore://weborigami.org/samples/greetings/, files:snapshot
+$ ori copy explore://weborigami.org/samples/greetings/, snapshot/
 $ ls snapshot
 Alice      Bob        Carol
 ```
