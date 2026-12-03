@@ -330,7 +330,7 @@ If a path references a file, a trailing slash instructs Origami to [unpack](file
 - `data/links.json` returns the raw file buffer; see more below
 - `data/links.json/` returns the data unpacked from the JSON text in the file
 
-### Result of a file path
+### File paths
 
 A path to a file returns the raw contents of the indicated file.
 

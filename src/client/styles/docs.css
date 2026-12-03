@@ -230,6 +230,10 @@ nav a:hover {
 
 #sideBar {
   grid-column: 1; /* Baffled as to why this is necessary. */
+
+  a:visited {
+    color: #784fb5;
+  }
 }
 
 #sideBar:has(li) {
